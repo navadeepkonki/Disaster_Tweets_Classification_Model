@@ -71,21 +71,7 @@ Evaluation
 
 All 9 variants evaluated on the held-out test set. Metrics shown are **F1-Macro** and **ROC-AUC** — primary indicators for imbalanced binary classification.
 
-| # | Model | Imbalance Strategy | Accuracy | F1-Macro | F1-Weighted | ROC-AUC | PR-AUC |
-|---|---|---|---|---|---|---|---|
-| 1 | Logistic Regression | Baseline | 0.8900 | — | — | 0.9100 | — |
-| 2 | Random Forest | Baseline | 0.8700 | — | — | 0.9000 | — |
-| 3 | Neural Network (MLP) | Baseline | 0.8900 | — | — | 0.8900 | — |
-| 4 | Logistic Regression | Class Weight | — | — | — | — | — |
-| 5 | Random Forest | Class Weight | — | — | — | — | — |
-| 6 | Neural Network (MLP) | Class Weight | — | — | — | — | — |
-| 7 | Logistic Regression | SMOTE | — | — | — | — | — |
-| 8 | Random Forest | SMOTE | — | — | — | — | — |
-| 9 | Neural Network (MLP) | SMOTE | — | — | — | — | — |
-
-> **Note:** Rows 4–9 will populate once the notebook's final `comparison_df` output is available. Run the notebook end-to-end and copy the printed `comparison_df` values here.
-
-The in-notebook summary table (Baseline only) is:
+The summary table (Baseline only) is:
 
 | Model | Accuracy | ROC-AUC | F1 (Disaster) | Recall (Disaster) |
 |---|---|---|---|---|
@@ -187,4 +173,3 @@ No code changes needed — runs on CPU otherwise.
 
 **Group 10 — NIT Calicut · CS3099E**
 
-> Fill in team member names here.
